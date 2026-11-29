@@ -3,6 +3,17 @@
     <channel>
         <title>AppWink</title>
         <item>
+            <title>0.1.48</title>
+            <pubDate>Sun, 29 Nov 2026 16:03:16 +0800</pubDate>
+            <link>https://github.com/Kairan-Peng/AppWink/releases/tag/v0.1.48</link>
+            <sparkle:fullReleaseNotesLink>https://github.com/Kairan-Peng/AppWink/releases/tag/v0.1.48</sparkle:fullReleaseNotesLink>
+            <sparkle:version>49</sparkle:version>
+            <sparkle:shortVersionString>0.1.48</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <sparkle:releaseNotesLink>https://kairan-peng.github.io/appwink-updates/release-notes/AppWink-v0.1.48-build49-mac.html</sparkle:releaseNotesLink>
+            <enclosure url="https://kairan-peng.github.io/appwink-updates/downloads/AppWink-v0.1.48-build49-mac.dmg" length="5688626" type="application/octet-stream" sparkle:edSignature="U/IsHAm6bWEUboO172gTWxd9lLOT8D/kHyz9Ovt5TCewoCW3lDJ58nZDxJOuXgKFlBpGH1omR6NeX7YMeNmsBQ=="/>
+        </item>
+        <item>
             <title>0.1.47</title>
             <pubDate>Thu, 12 Nov 2026 22:21:31 +0800</pubDate>
             <link>https://github.com/Kairan-Peng/AppWink/releases/tag/v0.1.47</link>

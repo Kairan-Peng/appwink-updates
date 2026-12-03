@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>AppWink 0.1.49 Release Notes</title>
+  <style>
+    :root { color-scheme: light dark; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      background: #f5f5f7;
+      color: #111827;
+    }
+    main {
+      max-width: 840px;
+      margin: 0 auto;
+      padding: 40px 24px 56px;
+    }
+    h1 {
+      margin: 0 0 20px;
+      font-size: 28px;
+      line-height: 1.2;
+    }
+    h2, h3, h4, h5, h6 {
+      margin: 28px 0 12px;
+      line-height: 1.25;
+    }
+    p, li {
+      font-size: 15px;
+      line-height: 1.7;
+    }
+    p, ul, ol, pre {
+      margin: 0;
+    }
+    p + p, p + ul, p + ol, ul + p, ol + p, h2 + p, h3 + p, h2 + ul, h3 + ul, h2 + ol, h3 + ol, pre + p, p + pre {
+      margin-top: 14px;
+    }
+    ul, ol {
+      padding-left: 24px;
+    }
+    code {
+      padding: 0.15em 0.35em;
+      border-radius: 6px;
+      background: rgba(15, 23, 42, 0.08);
+      font: 0.92em ui-monospace, SFMono-Regular, Menlo, monospace;
+    }
+    pre {
+      padding: 20px;
+      border-radius: 18px;
+      background: #ffffff;
+      box-shadow: 0 10px 30px rgba(15, 23, 42, 0.08);
+      overflow-x: auto;
+    }
+    pre code {
+      padding: 0;
+      background: transparent;
+      border-radius: 0;
+      font: 14px/1.6 ui-monospace, SFMono-Regular, Menlo, monospace;
+    }
+    a {
+      color: #2563eb;
+      text-decoration: none;
+    }
+    a:hover {
+      text-decoration: underline;
+    }
+    @media (prefers-color-scheme: dark) {
+      body { background: #0f172a; color: #e5e7eb; }
+      code { background: rgba(148, 163, 184, 0.16); }
+      pre {
+        background: #111827;
+        box-shadow: none;
+      }
+      a { color: #93c5fd; }
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <h1>AppWink v0.1.49</h1>
+<h2>更新</h2>
+<ul><li>所有应用、文件夹和文件热键共用一组修饰键，默认为 <code>⌥</code>。在「设置 → 功能 → 热键修饰键」点圆点开始录入，逐个或同时按下所需修饰键，再点方块保存。组合须包含 <code>⌥</code>、<code>⌘</code>、<code>⌃</code> 中的至少一个，也可加入 <code>⇧</code>。AppWink 会保留复制、粘贴和锁屏等常用快捷键。</li><li>「配置热键」顶部显示当前组合，每行只显示分配给该目标的主键。升级后，旧高级热键保留原主键，统一使用 <code>⌥</code>。若因此出现冲突，列表会标出相关项，重新分配主键后即可恢复。</li><li>长按左侧 <code>⌥</code> 查看左半键盘，长按右侧 <code>⌥</code> 查看右半键盘。可配置的字母、数字和标点键清晰显示，已绑定的键位显示目标图标，所选修饰键用彩色描边标出。两侧键盘的内缘保留渐变。</li><li>点击菜单栏网速，按上传与下载的总速率查看当前最活跃的应用，最多显示五项。每行分别列出上下行速率，能识别所属应用的进程会合并到该应用，排行显示对应的应用图标，独立服务按进程名显示。统计包含本机连接。点击面板外即可关闭排行并停止按应用采样。</li></ul>
+<h2>安装</h2>
+<p>支持 macOS 14 或更新版本，兼容 Apple Silicon 和 Intel。在 AppWink 内选择「检查更新」，或从 GitHub Releases 下载通用 DMG，将 AppWink 拖入「应用程序」。</p>
+<h2>English</h2>
+<ul><li>All app, folder, and file hotkeys now share one modifier combination, with <code>⌥</code> as the default. In Settings → Features → Hotkey Modifiers, click the dot, press modifiers together or one at a time, then click the square to save. Include at least one of <code>⌥</code>, <code>⌘</code>, or <code>⌃</code>, and optionally add <code>⇧</code>. Common shortcuts for actions such as Copy, Paste, and Lock Screen are reserved.</li><li>Configure Hotkeys shows the shared modifiers at the top and just the main key in each row. When upgrading, existing advanced shortcuts keep their main keys and adopt <code>⌥</code>. The list flags any resulting conflicts so you can reassign a key.</li><li>Hold left <code>⌥</code> to see the left half of the virtual keyboard, or right <code>⌥</code> to see the right. Available letters, numbers, and punctuation stand out. Bound keys show target icons, and colored outlines identify the selected modifiers. The inner edge of each half fades out.</li><li>Click the menu bar network speed to see up to five apps ranked by combined upload and download rate. Each row shows both rates and the app icon when available. Processes are grouped under their app when identifiable, and standalone services appear by name. The ranking includes local connections. Click outside the panel to close it and stop per-app sampling.</li></ul>
+<p>Use Check for Updates in AppWink, or download the universal DMG from GitHub Releases and drag AppWink into Applications. Requires macOS 14 or later on Apple Silicon or Intel.</p>
+  </main>
+</body>
+</html>
